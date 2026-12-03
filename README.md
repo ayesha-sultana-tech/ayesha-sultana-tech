@@ -219,33 +219,38 @@ Currently developing knowledge of ethical hacking methodologies and cybersecurit
 
 <!-- ==================== GITHUB STATS ==================== -->
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayesha-sultana-tech&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A78BFA&text_color=DDD6FE&rank_icon=github" alt="GitHub Stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayesha-sultana-tech&theme=tokyonight" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayesha-sultana-tech&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=DDD6FE" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayesha-sultana-tech&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ayesha-sultana-tech&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=C084FC&currStreakLabel=C084FC&sideLabels=DDD6FE&dates=A78BFA&currStreakNum=E9D5FF&sideNums=E9D5FF" alt="GitHub Streak" />
+<img width="85%" src="https://streak-stats.demolab.com?user=ayesha-sultana-tech&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=C084FC&currStreakLabel=C084FC&sideLabels=DDD6FE&dates=A78BFA&currStreakNum=E9D5FF&sideNums=E9D5FF" alt="GitHub Streak" />
 
 </div>
+
+---
 
 ---
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayesha-sultana-tech&bg_color=0D1117&color=C084FC&line=8B5CF6&point=E9D5FF&area=true&area_color=4C1D95&hide_border=true" alt="Contribution Graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayesha-sultana-tech&theme=tokyonight" alt="Contribution Activity" />
 
 </div>
 
 ---
+
 
 <!-- ==================== CONNECT ==================== -->
 
